@@ -14,6 +14,7 @@ import {
     CardContent 
 } from "@/components/ui/card"
 import Link from "next/link"
+import TransactionForm from "@/components/transaction-form"
 
 export default function NewTransactionPage(){
     return(
@@ -45,7 +46,9 @@ export default function NewTransactionPage(){
                         New Transaction
                     </CardTitle>
                 </CardHeader>
-                <CardContent>Transactions</CardContent>
+                <CardContent>
+                    <TransactionForm/>
+                </CardContent>
 
             </Card>
         </div>
