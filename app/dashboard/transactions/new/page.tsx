@@ -28,7 +28,7 @@ export default function NewTransactionPage(){
                     </BreadcrumbItem>
                     <BreadcrumbSeparator />
                     <BreadcrumbItem>
-                        <BreadcrumbLink render={<Link href="/dashboard/transaction" />}>
+                        <BreadcrumbLink render={<Link href="/dashboard/transactions/new" />}>
                             Transaction
                         </BreadcrumbLink>
                     </BreadcrumbItem>
